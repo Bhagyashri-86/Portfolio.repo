@@ -1,0 +1,68 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #0f172a;
+  color: white;
+}
+
+nav {
+  background-color: #1e293b;
+  padding: 20px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+section {
+  padding: 40px;
+  text-align: center;
+}
+
+h2 {
+  color: #38bdf8;
+}
+
+a {
+  color: #facc15;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  color: white;
+}
+.github-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.repo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 30px auto;
+}
+
+.repo-card {
+  background-color: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.repo-card:hover {
+  transform: translateY(-8px);
+  background-color: #334155;
+}
+
+.repo-card h3 {
+  margin-bottom: 10px;
+}
+
+.repo-card a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #38bdf8;
+  font-weight: bold;
+}
